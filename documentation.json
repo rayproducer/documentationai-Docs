@@ -2,10 +2,14 @@
   "name": "RayAsk",
   "colors": {
     "light": {
-      "brand": "#F97316"
+      "brand": "#F97316",
+      "heading": "#1A1A1A",
+      "text": "#4B5563"
     },
     "dark": {
-      "brand": "#FDBA74"
+      "brand": "#F97316",
+      "heading": "#F2F2F2",
+      "text": "#C1C1C1"
     }
   },
   "navigation": {
