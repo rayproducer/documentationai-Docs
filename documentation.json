@@ -1,5 +1,5 @@
 {
-  "name": "Starter Kit",
+  "name": "RayAsk",
   "colors": {
     "light": {
       "brand": "#F97316"
@@ -150,5 +150,11 @@
         ]
       }
     ]
-  }
+  },
+  "title": "RayAsk",
+  "description": "A centralized documentation database for guides, workflows, systems, and structured knowledge across projects, clients, and tools. Built by Ray Brown.",
+  "template": "classic",
+  "logo-dark": "https://blob-cdn.documentation.ai/org-91104ff7-da44-476a-b5fd-5512384a430c/doc-1adb78b2-d79a-42ad-adaf-840e00e79c0e/1776275758386-dfjsy6z0jvp-RA-Logo-1.jpg?fm=auto&auto=compress%2Cformat",
+  "favicon": "https://blob-cdn.documentation.ai/org-91104ff7-da44-476a-b5fd-5512384a430c/doc-1adb78b2-d79a-42ad-adaf-840e00e79c0e/1776275758386-dfjsy6z0jvp-RA-Logo-1.jpg?fm=auto&auto=compress%2Cformat",
+  "logo-light": "https://blob-cdn.documentation.ai/org-91104ff7-da44-476a-b5fd-5512384a430c/doc-1adb78b2-d79a-42ad-adaf-840e00e79c0e/1776275758386-dfjsy6z0jvp-RA-Logo-1.jpg?fm=auto&auto=compress%2Cformat"
 }
