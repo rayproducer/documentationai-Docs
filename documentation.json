@@ -1,5 +1,5 @@
 {
-  "name": "RayAsk",
+  "name": "Ray Producer",
   "colors": {
     "light": {
       "brand": "#F97316",
@@ -155,7 +155,7 @@
       }
     ]
   },
-  "title": "RayAsk",
+  "title": "Ray Producer",
   "description": "A centralized documentation database for guides, workflows, systems, and structured knowledge across projects, clients, and tools. Built by Ray Brown.",
   "template": "classic",
   "logo-dark": "https://blob-cdn.documentation.ai/org-91104ff7-da44-476a-b5fd-5512384a430c/doc-1adb78b2-d79a-42ad-adaf-840e00e79c0e/1776276462271-kr5qog7ht1l-RayAsk-logo-1.RayAsk logo 1?fm=auto&auto=compress%2Cformat",
