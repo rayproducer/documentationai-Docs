@@ -50,6 +50,14 @@
         "title": "AI Connections",
         "path": "ai-connections",
         "public": true
+      },
+      {
+        "title": "Referral Credits",
+        "path": "referral-credits"
+      },
+      {
+        "title": "Quick Pages and Languages",
+        "path": "quick-pages-and-languages"
       }
     ]
   }
