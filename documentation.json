@@ -53,11 +53,13 @@
       },
       {
         "title": "Referral Credits",
-        "path": "referral-credits"
+        "path": "referral-credits",
+        "public": true
       },
       {
         "title": "Quick Pages and Languages",
-        "path": "quick-pages-and-languages"
+        "path": "quick-pages-and-languages",
+        "public": true
       }
     ]
   }
