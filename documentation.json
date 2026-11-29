@@ -1,164 +1,51 @@
 {
-  "name": "Ray Producer",
+  "name": "YIZIO Docs",
+  "title": "YIZIO Docs",
+  "description": "Learn how to publish YIZIO pages, connect a custom domain, and edit drafts with your AI app.",
+  "initialRoute": "getting-started",
+  "template": "classic",
+  "logo-light": "https://yizio.com/brand/yiz-mark-yellow.svg",
+  "logo-dark": "https://yizio.com/brand/yiz-mark-yellow.svg",
+  "logo-small-light": "https://yizio.com/brand/yiz-mark-yellow.svg",
+  "logo-small-dark": "https://yizio.com/brand/yiz-mark-yellow.svg",
+  "favicon": "https://yizio.com/brand/yiz-mark-yellow.svg",
   "colors": {
     "light": {
-      "brand": "#F97316",
-      "heading": "#1A1A1A",
-      "text": "#4B5563"
+      "brand": "#FFD126",
+      "heading": "#20211F",
+      "text": "#444640"
     },
     "dark": {
-      "brand": "#F97316",
+      "brand": "#FFD126",
       "heading": "#F2F2F2",
       "text": "#C1C1C1"
     }
   },
+  "navbar": {
+    "actions": {
+      "primary": {
+        "title": "Open YIZIO",
+        "link": "https://yizio.com/"
+      }
+    }
+  },
   "navigation": {
-    "tabs": [
+    "pages": [
       {
-        "tab": "Documentation",
-        "icon": "book",
-        "groups": [
-          {
-            "group": "Start Here",
-            "icon": "rocket",
-            "pages": [
-              {
-                "title": "Introduction",
-                "path": "introduction",
-                "icon": "home"
-              },
-              {
-                "title": "Quickstart",
-                "path": "quickstart",
-                "icon": "zap"
-              },
-              {
-                "title": "Components",
-                "path": "components",
-                "icon": "code"
-              }
-            ]
-          },
-          {
-            "group": "Components",
-            "icon": "layers",
-            "pages": [
-              {
-                "title": "Images",
-                "path": "components/images",
-                "icon": "image"
-              },
-              {
-                "title": "Cards",
-                "path": "components/cards",
-                "icon": "square"
-              },
-              {
-                "title": "Code",
-                "path": "components/code",
-                "icon": "code"
-              },
-              {
-                "title": "Callouts",
-                "path": "components/callouts",
-                "icon": "message-square"
-              },
-              {
-                "title": "Steps",
-                "path": "components/steps",
-                "icon": "list-ordered"
-              },
-              {
-                "title": "Tabs",
-                "path": "components/tabs",
-                "icon": "columns"
-              }
-            ]
-          }
-        ]
+        "title": "Getting Started",
+        "path": "getting-started",
+        "public": true
       },
       {
-        "tab": "API Reference",
-        "icon": "code",
-        "groups": [
-          {
-            "group": "Overview",
-            "icon": "file-text",
-            "pages": [
-              {
-                "title": "Authentication",
-                "path": "authentication",
-                "icon": "lock"
-              }
-            ]
-          },
-          {
-            "group": "Sample Endpoints",
-            "openapi": "openapi.yaml"
-          }
-        ]
+        "title": "Custom Domains",
+        "path": "custom-domains",
+        "public": true
       },
       {
-        "tab": "Help Center",
-        "icon": "help-circle",
-        "pages": [
-          {
-            "title": "Help Center",
-            "path": "help-center",
-            "icon": "home"
-          },
-          {
-            "group": "FAQs",
-            "icon": "help-circle",
-            "expandable": false,
-            "pages": [
-              {
-                "title": "Documentation Source",
-                "path": "help-center/faq/getting-started"
-              }
-            ]
-          },
-          {
-            "group": "Troubleshooting",
-            "icon": "alert-triangle",
-            "expandable": false,
-            "pages": [
-              {
-                "title": "Page Missing in Sidebar",
-                "path": "help-center/troubleshooting/install-error"
-              }
-            ]
-          },
-          {
-            "group": "Guides",
-            "icon": "book-open",
-            "expandable": false,
-            "pages": [
-              {
-                "title": "Create Your First Page",
-                "path": "help-center/guides/setup-project"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "Changelog",
-        "icon": "clock",
-        "pages": [
-          {
-            "title": "Changelog",
-            "path": "changelog",
-            "icon": "history"
-          }
-        ]
+        "title": "AI Connections",
+        "path": "ai-connections",
+        "public": true
       }
     ]
-  },
-  "title": "Ray Producer",
-  "description": "A centralized documentation database for guides, workflows, systems, and structured knowledge across projects, clients, and tools.",
-  "template": "atlas",
-  "logo-dark": "https://blob-cdn.documentation.ai/org-91104ff7-da44-476a-b5fd-5512384a430c/doc-1adb78b2-d79a-42ad-adaf-840e00e79c0e/1776276462271-kr5qog7ht1l-RayAsk-logo-1.RayAsk logo 1?fm=auto&auto=compress%2Cformat",
-  "favicon": "https://blob-cdn.documentation.ai/org-91104ff7-da44-476a-b5fd-5512384a430c/doc-1adb78b2-d79a-42ad-adaf-840e00e79c0e/1776276462271-kr5qog7ht1l-RayAsk-logo-1.RayAsk logo 1?fm=auto&auto=compress%2Cformat",
-  "logo-light": "https://blob-cdn.documentation.ai/org-91104ff7-da44-476a-b5fd-5512384a430c/doc-1adb78b2-d79a-42ad-adaf-840e00e79c0e/1776276462271-kr5qog7ht1l-RayAsk-logo-1.RayAsk logo 1?fm=auto&auto=compress%2Cformat"
+  }
 }
