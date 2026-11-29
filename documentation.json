@@ -37,6 +37,11 @@
         "public": true
       },
       {
+        "title": "Create a Menu From a Photo",
+        "path": "create-a-menu-from-a-photo",
+        "public": true
+      },
+      {
         "title": "Custom Domains",
         "path": "custom-domains",
         "public": true
