@@ -1,0 +1,17 @@
+---
+title: Custom Domains
+description: Connect a domain you own and choose what visitors see at its main address.
+---
+## Connect Your Domain
+
+1. Open **Domains** in your YIZIO dashboard. Enter the domain or subdomain you want to use and select **Show DNS Records**.
+2. At your DNS provider, add the TXT verification record and the routing record displayed in YIZIO. Use the exact name and value shown for your domain.
+3. Return to YIZIO and select **Verify Connection**.
+
+Use a subdomain such as `pages.example.com` if you already use your main address for another website. In Cloudflare, use a **CNAME** for routing, set **Proxy Status** to **DNS only**, and leave **TTL** on **Auto**. Use `@` in the **Name** field when you are connecting the root domain.
+
+## Choose a Home Page
+
+After your domain is connected, select a published page in **Choose a Home Page** and save it. Use **Create a Home Page** to start a Link Page if you need a new draft. Publish the draft before selecting it as your home page.
+
+Visitors see **Coming Soon** at the main address until you assign a published page. Published pages continue to open at their numbered links.
