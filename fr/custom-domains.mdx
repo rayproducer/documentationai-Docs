@@ -1,0 +1,16 @@
+---
+title: "Domaines personnalisés"
+description: "Connectez votre domaine et choisissez la page qui s’ouvre à son adresse principale."
+---
+
+## Connecter le domaine
+
+1. Ouvrez **Domains**, saisissez votre domaine ou sous-domaine et sélectionnez **Show DNS Records**.
+2. <Icon icon="globe" /> Chez votre fournisseur DNS, ajoutez l’enregistrement TXT de vérification et l’enregistrement de routage indiqués. Reprenez exactement leurs noms et valeurs.
+3. <Icon icon="shield-check" /> Revenez dans YIZIO et choisissez **Verify Connection**.
+
+Utilisez un sous-domaine comme `pages.example.com` si l’adresse principale est déjà utilisée. Dans Cloudflare, choisissez **CNAME** pour le routage, **DNS only** dans **Proxy Status** et **Auto** dans **TTL**. Pour le domaine racine, indiquez `@` dans **Name**.
+
+## Choisir une page d’accueil
+
+<Icon icon="house" /> Une fois le domaine connecté, sélectionnez une page publiée dans **Choose a Home Page** et enregistrez. **Create a Home Page** permet de créer un brouillon **Link Page**. Publiez-le avant de le sélectionner. **Coming Soon** s’affiche tant qu’aucune page n’est attribuée. Les liens numérotés restent accessibles.

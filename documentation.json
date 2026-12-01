@@ -243,6 +243,219 @@
             "public": true
           }
         ]
+      },
+      {
+        "language": "Deutsch",
+        "icon": "languages",
+        "pages": [
+          {
+            "title": "Erste Schritte",
+            "path": "de/getting-started",
+            "public": true
+          },
+          {
+            "title": "Dashboard und Sichtbarkeit in Suchmaschinen",
+            "path": "de/dashboard-and-search-visibility",
+            "public": true
+          },
+          {
+            "title": "Menü aus einem Foto erstellen",
+            "path": "de/create-a-menu-from-a-photo",
+            "public": true
+          },
+          {
+            "title": "Visitenkarte erstellen",
+            "path": "de/create-a-business-card",
+            "public": true
+          },
+          {
+            "title": "Veranstaltungsseite erstellen",
+            "path": "de/create-an-event-page",
+            "public": true
+          },
+          {
+            "title": "Veröffentlichungsoptionen und Seitenplätze",
+            "path": "de/page-slots-and-publishing",
+            "public": true
+          },
+          {
+            "title": "Quick Pages und Sprachversionen",
+            "path": "de/quick-pages-and-languages",
+            "public": true
+          },
+          {
+            "title": "Scan-Guthaben",
+            "path": "de/scan-credits",
+            "public": true
+          },
+          {
+            "title": "Eigene Domains",
+            "path": "de/custom-domains",
+            "public": true
+          },
+          {
+            "title": "Klickbenachrichtigungen und Telegram",
+            "path": "de/click-alerts-and-telegram",
+            "public": true
+          },
+          {
+            "title": "QR Connect und Pay Connect",
+            "path": "de/qr-connect-and-pay-connect",
+            "public": true
+          },
+          {
+            "title": "KI-Verbindungen",
+            "path": "de/ai-connections",
+            "public": true
+          },
+          {
+            "title": "Empfehlungsguthaben",
+            "path": "de/referral-credits",
+            "public": true
+          }
+        ]
+      },
+      {
+        "language": "Français",
+        "icon": "languages",
+        "pages": [
+          {
+            "title": "Premiers pas",
+            "path": "fr/getting-started",
+            "public": true
+          },
+          {
+            "title": "Tableau de bord et visibilité dans les moteurs de recherche",
+            "path": "fr/dashboard-and-search-visibility",
+            "public": true
+          },
+          {
+            "title": "Créer un menu à partir d’une photo",
+            "path": "fr/create-a-menu-from-a-photo",
+            "public": true
+          },
+          {
+            "title": "Créer une carte de visite",
+            "path": "fr/create-a-business-card",
+            "public": true
+          },
+          {
+            "title": "Créer une page d’événement",
+            "path": "fr/create-an-event-page",
+            "public": true
+          },
+          {
+            "title": "Options et emplacements de publication",
+            "path": "fr/page-slots-and-publishing",
+            "public": true
+          },
+          {
+            "title": "Quick Pages et versions linguistiques",
+            "path": "fr/quick-pages-and-languages",
+            "public": true
+          },
+          {
+            "title": "Crédits de numérisation",
+            "path": "fr/scan-credits",
+            "public": true
+          },
+          {
+            "title": "Domaines personnalisés",
+            "path": "fr/custom-domains",
+            "public": true
+          },
+          {
+            "title": "Alertes de clics et Telegram",
+            "path": "fr/click-alerts-and-telegram",
+            "public": true
+          },
+          {
+            "title": "QR Connect et Pay Connect",
+            "path": "fr/qr-connect-and-pay-connect",
+            "public": true
+          },
+          {
+            "title": "Connexions aux applications d’IA",
+            "path": "fr/ai-connections",
+            "public": true
+          },
+          {
+            "title": "Crédits de parrainage",
+            "path": "fr/referral-credits",
+            "public": true
+          }
+        ]
+      },
+      {
+        "language": "简体中文",
+        "icon": "languages",
+        "pages": [
+          {
+            "title": "快速入门",
+            "path": "zh/getting-started",
+            "public": true
+          },
+          {
+            "title": "控制面板与搜索可见性",
+            "path": "zh/dashboard-and-search-visibility",
+            "public": true
+          },
+          {
+            "title": "用照片创建菜单",
+            "path": "zh/create-a-menu-from-a-photo",
+            "public": true
+          },
+          {
+            "title": "创建名片",
+            "path": "zh/create-a-business-card",
+            "public": true
+          },
+          {
+            "title": "创建活动页面",
+            "path": "zh/create-an-event-page",
+            "public": true
+          },
+          {
+            "title": "发布选项与名额",
+            "path": "zh/page-slots-and-publishing",
+            "public": true
+          },
+          {
+            "title": "Quick Pages 与语言版本",
+            "path": "zh/quick-pages-and-languages",
+            "public": true
+          },
+          {
+            "title": "扫描点数",
+            "path": "zh/scan-credits",
+            "public": true
+          },
+          {
+            "title": "自定义域名",
+            "path": "zh/custom-domains",
+            "public": true
+          },
+          {
+            "title": "点击提醒与 Telegram",
+            "path": "zh/click-alerts-and-telegram",
+            "public": true
+          },
+          {
+            "title": "QR Connect 与 Pay Connect",
+            "path": "zh/qr-connect-and-pay-connect",
+            "public": true
+          },
+          {
+            "title": "连接 AI 应用",
+            "path": "zh/ai-connections",
+            "public": true
+          },
+          {
+            "title": "推荐奖励点数",
+            "path": "zh/referral-credits",
+            "public": true
+          }
+        ]
       }
     ]
   }

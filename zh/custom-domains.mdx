@@ -1,0 +1,16 @@
+---
+title: "自定义域名"
+description: "连接自己的域名，并选择访问主地址时打开的页面。"
+---
+
+## 连接域名
+
+1. 打开 **Domains**，输入域名或子域名，然后选择 **Show DNS Records**。
+2. <Icon icon="globe" /> 在 DNS 服务商处添加 YIZIO 显示的 TXT 验证记录和路由记录。准确填写显示的名称和值。
+3. <Icon icon="shield-check" /> 返回 YIZIO 并选择 **Verify Connection**。
+
+如果主地址已有网站，可使用 `pages.example.com` 之类的子域名。在 Cloudflare 中，使用 **CNAME** 路由，把 **Proxy Status** 设为 **DNS only**，把 **TTL** 保持为 **Auto**。连接根域名时，在 **Name** 中填写 `@`。
+
+## 选择首页
+
+<Icon icon="house" /> 连接后，在 **Choose a Home Page** 中选择并保存一个已发布页面。需要新页面时，可用 **Create a Home Page** 创建 **Link Page** 草稿，先发布再选择。分配前，主地址显示 **Coming Soon**。已发布页面仍可通过各自的数字链接访问。
