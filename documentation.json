@@ -30,71 +30,148 @@
     }
   },
   "navigation": {
-    "pages": [
+    "languages": [
       {
-        "title": "Getting Started",
-        "path": "getting-started",
-        "public": true
+        "language": "English",
+        "icon": "languages",
+        "pages": [
+          {
+            "title": "Getting Started",
+            "path": "getting-started",
+            "public": true
+          },
+          {
+            "title": "Dashboard and Search Visibility",
+            "path": "dashboard-and-search-visibility",
+            "public": true
+          },
+          {
+            "title": "Create a Menu From a Photo",
+            "path": "create-a-menu-from-a-photo",
+            "public": true
+          },
+          {
+            "title": "Create a Business Card",
+            "path": "create-a-business-card",
+            "public": true
+          },
+          {
+            "title": "Create an Event Page",
+            "path": "create-an-event-page",
+            "public": true
+          },
+          {
+            "title": "Page Slots and Publishing",
+            "path": "page-slots-and-publishing",
+            "public": true
+          },
+          {
+            "title": "Quick Pages and Languages",
+            "path": "quick-pages-and-languages",
+            "public": true
+          },
+          {
+            "title": "Scan Credits",
+            "path": "scan-credits",
+            "public": true
+          },
+          {
+            "title": "Custom Domains",
+            "path": "custom-domains",
+            "public": true
+          },
+          {
+            "title": "Click Alerts and Telegram",
+            "path": "click-alerts-and-telegram",
+            "public": true
+          },
+          {
+            "title": "QR Connect and Pay Connect",
+            "path": "qr-connect-and-pay-connect",
+            "public": true
+          },
+          {
+            "title": "AI Connections",
+            "path": "ai-connections",
+            "public": true
+          },
+          {
+            "title": "Referral Credits",
+            "path": "referral-credits",
+            "public": true
+          }
+        ]
       },
       {
-        "title": "Dashboard and Search Visibility",
-        "path": "dashboard-and-search-visibility",
-        "public": true
-      },
-      {
-        "title": "Create a Menu From a Photo",
-        "path": "create-a-menu-from-a-photo",
-        "public": true
-      },
-      {
-        "title": "Create a Business Card",
-        "path": "create-a-business-card",
-        "public": true
-      },
-      {
-        "title": "Create an Event Page",
-        "path": "create-an-event-page",
-        "public": true
-      },
-      {
-        "title": "Page Slots and Publishing",
-        "path": "page-slots-and-publishing",
-        "public": true
-      },
-      {
-        "title": "Quick Pages and Languages",
-        "path": "quick-pages-and-languages",
-        "public": true
-      },
-      {
-        "title": "Scan Credits",
-        "path": "scan-credits",
-        "public": true
-      },
-      {
-        "title": "Custom Domains",
-        "path": "custom-domains",
-        "public": true
-      },
-      {
-        "title": "Click Alerts and Telegram",
-        "path": "click-alerts-and-telegram",
-        "public": true
-      },
-      {
-        "title": "QR Connect and Pay Connect",
-        "path": "qr-connect-and-pay-connect",
-        "public": true
-      },
-      {
-        "title": "AI Connections",
-        "path": "ai-connections",
-        "public": true
-      },
-      {
-        "title": "Referral Credits",
-        "path": "referral-credits",
-        "public": true
+        "language": "Magyar",
+        "icon": "languages",
+        "pages": [
+          {
+            "title": "Első lépések",
+            "path": "hu/getting-started",
+            "public": true
+          },
+          {
+            "title": "Irányítópult és keresőbeli láthatóság",
+            "path": "hu/dashboard-and-search-visibility",
+            "public": true
+          },
+          {
+            "title": "Étlap készítése fotóból",
+            "path": "hu/create-a-menu-from-a-photo",
+            "public": true
+          },
+          {
+            "title": "Névjegykártya készítése",
+            "path": "hu/create-a-business-card",
+            "public": true
+          },
+          {
+            "title": "Eseményoldal készítése",
+            "path": "hu/create-an-event-page",
+            "public": true
+          },
+          {
+            "title": "Közzétételi lehetőségek és oldalhelyek",
+            "path": "hu/page-slots-and-publishing",
+            "public": true
+          },
+          {
+            "title": "Quick Pages és nyelvi változatok",
+            "path": "hu/quick-pages-and-languages",
+            "public": true
+          },
+          {
+            "title": "Szkennelési kreditek",
+            "path": "hu/scan-credits",
+            "public": true
+          },
+          {
+            "title": "Saját domain beállítása",
+            "path": "hu/custom-domains",
+            "public": true
+          },
+          {
+            "title": "Kattintási értesítések és Telegram",
+            "path": "hu/click-alerts-and-telegram",
+            "public": true
+          },
+          {
+            "title": "QR Connect és Pay Connect",
+            "path": "hu/qr-connect-and-pay-connect",
+            "public": true
+          },
+          {
+            "title": "AI-alkalmazások csatlakoztatása",
+            "path": "hu/ai-connections",
+            "public": true
+          },
+          {
+            "title": "Ajánlásért járó kreditek",
+            "path": "hu/referral-credits",
+            "public": true
+          }
+        ]
       }
     ]
   }

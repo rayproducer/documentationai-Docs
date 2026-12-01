@@ -1,0 +1,18 @@
+---
+title: "Saját domain beállítása"
+description: "Kapcsold össze a saját domainedet a YIZIO-val, és válaszd ki, melyik oldal nyíljon meg rajta."
+---
+
+## Domain csatlakoztatása
+
+1. A YIZIO irányítópultján nyisd meg a **Domains** részt. Írd be a használni kívánt domaint vagy aldomaint, majd válaszd a **Show DNS Records** lehetőséget.
+2. <Icon icon="globe" /> A DNS-szolgáltatódnál add hozzá a YIZIO által megjelenített TXT ellenőrző rekordot és az útválasztási rekordot. Pontosan a megjelenített nevet és értéket használd.
+3. <Icon icon="shield-check" /> Térj vissza a YIZIO-ba, és válaszd a **Verify Connection** lehetőséget.
+
+Ha a főcímeden már másik weboldal működik, használj aldomaint, például `pages.example.com`. A Cloudflare-ben az útválasztáshoz használj **CNAME** rekordot. A **Proxy Status** legyen **DNS only**, a **TTL** pedig **Auto**. A gyökérdomain csatlakoztatásakor a **Name** mezőbe `@` kerüljön.
+
+## Kezdőoldal kiválasztása
+
+<Icon icon="house" /> A csatlakozás után a **Choose a Home Page** mezőben válassz egy közzétett oldalt, és mentsd a beállítást. Ha új linkgyűjteményt szeretnél, a **Create a Home Page** gombbal készíthetsz **Link Page** piszkozatot. Tedd közzé, mielőtt kezdőoldalnak választod.
+
+A főcímen a **Coming Soon** felirat látható, amíg nem rendelsz hozzá közzétett oldalt. A már közzétett oldalak a saját számozott linkjükön továbbra is megnyithatók.
