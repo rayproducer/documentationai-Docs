@@ -172,6 +172,77 @@
             "public": true
           }
         ]
+      },
+      {
+        "language": "Español",
+        "icon": "languages",
+        "pages": [
+          {
+            "title": "Primeros pasos",
+            "path": "es/getting-started",
+            "public": true
+          },
+          {
+            "title": "Panel y visibilidad en buscadores",
+            "path": "es/dashboard-and-search-visibility",
+            "public": true
+          },
+          {
+            "title": "Crear un menú a partir de una foto",
+            "path": "es/create-a-menu-from-a-photo",
+            "public": true
+          },
+          {
+            "title": "Crear una tarjeta de presentación",
+            "path": "es/create-a-business-card",
+            "public": true
+          },
+          {
+            "title": "Crear una página de evento",
+            "path": "es/create-an-event-page",
+            "public": true
+          },
+          {
+            "title": "Opciones y cupos de publicación",
+            "path": "es/page-slots-and-publishing",
+            "public": true
+          },
+          {
+            "title": "Quick Pages y versiones en otros idiomas",
+            "path": "es/quick-pages-and-languages",
+            "public": true
+          },
+          {
+            "title": "Créditos de escaneo",
+            "path": "es/scan-credits",
+            "public": true
+          },
+          {
+            "title": "Dominios personalizados",
+            "path": "es/custom-domains",
+            "public": true
+          },
+          {
+            "title": "Alertas de clics y Telegram",
+            "path": "es/click-alerts-and-telegram",
+            "public": true
+          },
+          {
+            "title": "QR Connect y Pay Connect",
+            "path": "es/qr-connect-and-pay-connect",
+            "public": true
+          },
+          {
+            "title": "Conexiones con aplicaciones de IA",
+            "path": "es/ai-connections",
+            "public": true
+          },
+          {
+            "title": "Créditos por referidos",
+            "path": "es/referral-credits",
+            "public": true
+          }
+        ]
       }
     ]
   }

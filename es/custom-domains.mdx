@@ -1,0 +1,18 @@
+---
+title: "Dominios personalizados"
+description: "Conecta un dominio propio a YIZIO y elige qué página se abre en su dirección principal."
+---
+
+## Conectar tu dominio
+
+1. Abre **Domains** en el panel de YIZIO. Introduce el dominio o subdominio que quieres usar y selecciona **Show DNS Records**.
+2. <Icon icon="globe" /> En tu proveedor de DNS, añade el registro TXT de verificación y el registro de enrutamiento que muestra YIZIO. Usa exactamente el nombre y el valor que aparecen para tu dominio.
+3. <Icon icon="shield-check" /> Vuelve a YIZIO y selecciona **Verify Connection**.
+
+Si ya usas tu dirección principal para otro sitio, usa un subdominio como `pages.example.com`. En Cloudflare, usa un registro **CNAME** para el enrutamiento, selecciona **DNS only** en **Proxy Status** y deja **TTL** en **Auto**. Si conectas el dominio raíz, escribe `@` en **Name**.
+
+## Elegir una página de inicio
+
+<Icon icon="house" /> Una vez conectado el dominio, selecciona una página publicada en **Choose a Home Page** y guarda la selección. Si necesitas un nuevo borrador de **Link Page**, usa **Create a Home Page**. Publícalo antes de elegirlo como página de inicio.
+
+Los visitantes verán **Coming Soon** en la dirección principal hasta que asignes una página publicada. Las páginas que ya están publicadas seguirán abriéndose desde sus enlaces numerados.

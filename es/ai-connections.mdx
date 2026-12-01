@@ -1,0 +1,23 @@
+---
+title: "Conexiones con aplicaciones de IA"
+description: "Conecta una aplicación de IA para crear y actualizar borradores de YIZIO."
+---
+
+Puedes conectar Claude, ChatGPT o Codex para crear un borrador de YIZIO o actualizar uno existente. Revisa los cambios en YIZIO y publícalos cuando estén listos.
+
+## Conectar una aplicación
+
+<Image src="https://blob-cdn.documentation.ai/org-91104ff7-da44-476a-b5fd-5512384a430c/doc-1adb78b2-d79a-42ad-adaf-840e00e79c0e/1796126696202-ivdadlowtxp-ai-connections-setup.png?fm=auto&auto=compress%2Cformat" width="576" height="268" alt="Panel AI Connections con la dirección MCP Server URL y el botón Copy Setup Prompt." caption="Usa Copy Setup Prompt o introduce la dirección del servidor en la configuración de MCP de tu aplicación." />
+
+1. Abre **AI Connections** en YIZIO y selecciona **Copy Setup Prompt**.
+2. Pega el texto en la aplicación que quieres conectar. Si requiere una configuración manual, añade `https://yizio.com/mcp` como servidor MCP personalizado y usa OAuth.
+3. <Icon icon="shield-check" /> Inicia sesión en YIZIO cuando se te solicite y selecciona **Allow Draft Access**.
+4. Pídele a la aplicación que enumere tus borradores de YIZIO para comprobar la conexión.
+
+Las conexiones MCP personalizadas dependen de la configuración de tu aplicación y espacio de trabajo. Puedes administrar el acceso en **Connected Clients**.
+
+## Ejemplo de solicitud para crear un borrador
+
+> Crea un borrador de Link Page para mi portafolio. Incluye una presentación breve y enlaces a mis proyectos y a mi página de contacto. Dame el enlace del editor para revisar el borrador.
+
+Para actualizar una página, indica su título o el enlace del editor y describe qué campos quieres cambiar.
