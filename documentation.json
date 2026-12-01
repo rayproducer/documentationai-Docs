@@ -37,13 +37,53 @@
         "public": true
       },
       {
+        "title": "Dashboard and Search Visibility",
+        "path": "dashboard-and-search-visibility",
+        "public": true
+      },
+      {
         "title": "Create a Menu From a Photo",
         "path": "create-a-menu-from-a-photo",
         "public": true
       },
       {
+        "title": "Create a Business Card",
+        "path": "create-a-business-card",
+        "public": true
+      },
+      {
+        "title": "Create an Event Page",
+        "path": "create-an-event-page",
+        "public": true
+      },
+      {
+        "title": "Page Slots and Publishing",
+        "path": "page-slots-and-publishing",
+        "public": true
+      },
+      {
+        "title": "Quick Pages and Languages",
+        "path": "quick-pages-and-languages",
+        "public": true
+      },
+      {
+        "title": "Scan Credits",
+        "path": "scan-credits",
+        "public": true
+      },
+      {
         "title": "Custom Domains",
         "path": "custom-domains",
+        "public": true
+      },
+      {
+        "title": "Click Alerts and Telegram",
+        "path": "click-alerts-and-telegram",
+        "public": true
+      },
+      {
+        "title": "QR Connect and Pay Connect",
+        "path": "qr-connect-and-pay-connect",
         "public": true
       },
       {
@@ -54,11 +94,6 @@
       {
         "title": "Referral Credits",
         "path": "referral-credits",
-        "public": true
-      },
-      {
-        "title": "Quick Pages and Languages",
-        "path": "quick-pages-and-languages",
         "public": true
       }
     ]
